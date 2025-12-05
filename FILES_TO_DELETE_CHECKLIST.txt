@@ -1,0 +1,123 @@
+================================================================================
+FILES AND DIRECTORIES THAT CAN BE DELETED
+(for index.html standalone operation)
+================================================================================
+
+This checklist contains all files/directories that are NOT needed if you only
+want index.html to work standalone.
+
+================================================================================
+🗑️  DELETE THESE DIRECTORIES (entire directories):
+================================================================================
+
+  ❌ ambassadors/
+  ❌ archive/
+  ❌ brand-assets/
+  ❌ calculator/
+  ❌ common-scams/
+  ❌ community-code-of-conduct/
+  ❌ constitution/
+  ❌ contact/
+  ❌ crewardcalculator/
+  ❌ developers/
+  ❌ discover-cardano/
+  ❌ docs/
+  ❌ downloads/
+  ❌ entities/
+  ❌ events/
+  ❌ exchanges/
+  ❌ genesis/
+  ❌ governance/
+  ❌ hardforks/
+  ❌ insights/
+  ❌ news/
+  ❌ newsletter/
+  ❌ ouroboros/
+  ❌ research/
+  ❌ signal-governance/
+  ❌ stake-pool-delegation/
+  ❌ stake-pool-operation/
+  ❌ use-cases/
+  ❌ what-is-ada/
+  ❌ where-to-get-ada/
+
+================================================================================
+🗑️  DELETE THESE IMAGE DIRECTORIES (entire directories):
+================================================================================
+
+  ❌ img/authors/
+  ❌ img/brand-assets/
+  ❌ img/discover/
+  ❌ img/eras/
+  ❌ img/events/
+  ❌ img/flags/
+  ❌ img/insights/
+  ❌ img/logos/
+  ❌ img/wallets/
+
+================================================================================
+🗑️  DELETE THESE IMAGE FILES (specific files to remove):
+================================================================================
+
+From img/og/:
+  ❌ Delete all .jpg files EXCEPT: default.jpg
+
+From img/dotted-icons/:
+  ❌ Delete all icons EXCEPT:
+      ✅ Keep: people.svg
+      ✅ Keep: purpose.svg
+      ✅ Keep: research.svg
+      ✅ Keep: technology.svg
+      ✅ Keep: opportunity.svg
+
+From img/:
+  ❌ Delete: ada-round-dark.webp
+  ❌ Delete: ada-round.webp
+
+From assets/images/:
+  ⚠️  OPTIONAL - These may be loaded dynamically by JavaScript:
+      ❌ hero-header-ada-c36e91975ef7c8df6b02086c0d073720.webp
+      ❌ hero-header-braid-black-b0ff99e52672f4361825eda2f538c27e.svg
+      ❌ hero-header-braid-blue-22e5d4168891978d1a1835014fae2757.svg
+      ❌ hero-header-braid-red-blue-72887f1815b607ab1df9f4409ad801b0.svg
+      ❌ hero-header-dots-b281e4387b041f19fb67d4de7bd86725.webp
+      ❌ hero-header-dots-dark-cf2d4d951c3f4299aa4ffb7fdfef53e2.jpg
+      ❌ hero-header-fluid-blue-e8175cb804063900446a4d19b5a412fd.png
+      ❌ hero-header-overlap-cc14043ed0c5b74290a5120f4990aa14.png
+      ❌ hero-header-zoom-blue-red-ea4a8ce12723749171dd017b9ee19e40.svg
+      ❌ hero-header-zoom-full-5fcefe7ade49183e822861e2164d3392.png
+      ❌ hero-header-zoom-red-white-ffbccfae8ce630fd26640c9069c6edb0.png
+
+      ✅ KEEP: hero-header-welcome-fallback-e16bab9e43415939dc84d1f12709d4b7.jpg
+
+================================================================================
+✅  KEEP THESE FILES/DIRECTORIES (REQUIRED):
+================================================================================
+
+  ✅ index.html
+  ✅ assets/
+     ✅ css/styles.774e20fc.css
+     ✅ js/runtime_main.4d71f6d6.js
+     ✅ js/main.d2e0b824.js
+     ✅ fonts/ (both .ttf files)
+     ✅ images/hero-header-welcome-fallback-e16bab9e43415939dc84d1f12709d4b7.jpg
+  ✅ img/
+     ✅ favicon.ico
+     ✅ cardano-logo-blue.svg
+     ✅ cardano-logo-white.svg
+     ✅ cardano-white.svg
+     ✅ dotted-icons/ (keep only 5 icons listed above)
+     ✅ og/default.jpg
+  ✅ scripts/deactivateServiceWorker.js
+
+================================================================================
+⚠️  WARNINGS:
+================================================================================
+
+1. JavaScript may dynamically load images - test after deletion!
+2. Some assets in assets/images/ might be needed if JS loads them
+3. Links to other pages will return 404 errors (but page will still work)
+4. Always test in a browser after removing files
+
+================================================================================
+
